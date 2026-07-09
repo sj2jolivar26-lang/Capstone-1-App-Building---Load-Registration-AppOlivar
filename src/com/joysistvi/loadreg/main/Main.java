@@ -49,27 +49,44 @@ public class Main {
     }
         
 
-        public static void mainMenu(){
-            System.out.println("      [1] Unli Text");
-            System.out.println("      [2] Unli Call");
-            System.out.println("      [3] Unli Call N Text");
-            System.out.println("      [4] Check Balance");
-            System.out.println("      [5] Unli Text");
-            System.out.print("Enter Choice: ");
-            int mainMenuChoice = scanner.nextInt();
-            
-            switch(mainMenuChoice){
-                case 1:
-                    unliTextPromo();
-                    break;
-                case 2:
-                    unliCallPromo();
-                    break;
-                case 3:
-                    unliCallNTextPromo();
-                    break;
-            }
-        }
+        public static void mainMenu() {
+
+    System.out.println("      [1] Unli Text");
+    System.out.println("      [2] Unli Call");
+    System.out.println("      [3] Unli Call N Text");
+    System.out.println("      [4] Check Balance");
+    System.out.println("      [5] Exit");
+    System.out.print("Enter Choice: ");
+
+    int mainMenuChoice = scanner.nextInt();
+    scanner.nextLine();
+
+    switch(mainMenuChoice){
+
+        case 1:
+            unliTextPromo();
+            break;
+
+        case 2:
+            unliCallPromo();
+            break;
+
+        case 3:
+            unliCallNTextPromo();
+            break;
+
+        case 4:
+            checkBalances();
+            break;
+
+        case 5:
+            System.out.println("Thank you for using Sun Services.");
+            System.exit(0);
+
+        default:
+            System.out.println("Invalid Choice!");
+    }
+}
         
     public static void unliTextPromo(){
             System.out.println("**Enjoy Unli Text **");
